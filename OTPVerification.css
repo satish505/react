@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+.otp-container{
+    display:flex;
+    min-height:100vh;
+    background:#fff;
+}
+
+/* Left */
+
+.left-panel{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f8fbff;
+    padding:30px;
+}
+
+.verification-image{
+    width:100%;
+    max-width:650px;
+    object-fit:contain;
+    transform: translateX(127px);
+}
+
+/* Right */
+
+.right-panel{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.back-btn{
+    align-self:flex-start;
+    margin-bottom:50px;
+    color:#444;
+    cursor:pointer;
+    font-size:15px;
+}
+.right-panel h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.description{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:35px;
+}
+
+.otp-boxes{
+    display:flex;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+.otp-boxes input{
+    width:58px;
+    height:58px;
+    border:2px solid #cfcfcf;
+    border-radius:8px;
+    text-align:center;
+    font-size:24px;
+    outline:none;
+    transition:.3s;
+}
+
+.otp-boxes input:focus{
+    border-color:#3568ff;
+}
+
+.resend{
+    color:#777;
+    margin-bottom:30px;
+}
+
+.resend span{
+    color:#3568ff;
+    cursor:pointer;
+}
+
+button{
+    width:450px;
+    max-width:100%;
+    height:52px;
+    border:none;
+    border-radius:8px;
+    background:#3568ff;
+    color:#fff;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1f53f5;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .otp-container{
+        flex-direction:column;
+    }
+
+    .left-panel,
+    .right-panel{
+        width:100%;
+    }
+
+    .right-panel{
+        padding:30px;
+    }
+
+    .verification-image{
+        max-width:420px;
+    }
+
+    .otp-boxes{
+        justify-content:center;
+    }
+
+    .otp-boxes input{
+        width:45px;
+        height:45px;
+        font-size:20px;
+    }
+}
