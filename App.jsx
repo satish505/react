@@ -1,7 +1,7 @@
-import OTPVerification from "./components/OTPVerification";
+import Profile from "./pages/Profile";
 
 function App() {
-  return <OTPVerification />;
+  return <Profile />;
 }
 
 export default App;
